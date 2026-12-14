@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 1. TITLE shown in the browser tab -->
+  <title>Title of the work | Nisan Günalçın</title>
+  <!-- 2. One sentence about the work (shows in Google and link previews) -->
+  <meta name="description" content="One sentence about the work.">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!--
+    HOW TO USE THIS TEMPLATE
+    1. Copy this file in the "work" folder and rename it, e.g. my-new-work.html (lowercase, dashes, no spaces).
+    2. Make a folder images/my-new-work/ and put the photos in it as 01.jpg, 02.jpg, ... and a thumb.jpg for the grid.
+       Photos about 2000 px on the long side are plenty.
+    3. Fill in the parts marked below. Delete what you don't need (video, credits, book pages).
+    4. Add a tile for it on index.html and portfolio.html (copy one <li> ... </li> block there).
+  -->
+
+  <!-- HEADER: the same on every page -->
+  <header class="site-header">
+    <a class="logo" href="../index.html"><img src="../images/logo.png" alt="Nisan Günalçın" width="995" height="309"></a>
+    <nav class="site-nav">
+      <a href="../about.html">About</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <div class="work-head">
+        <div>
+          <!-- 3. Title, then year and medium. Each <span> is one item, the dots between them appear by themselves. -->
+          <h1>Title of the work</h1>
+          <p class="meta"><span>2026</span><span>video, 00:05:00</span><span>installation</span></p>
+        </div>
+        <div class="description">
+          <!-- 4. Description: one <p> per paragraph -->
+          <p>First paragraph about the work.</p>
+          <p>Second paragraph.</p>
+
+          <!-- 5. Credits / exhibited (optional): one <dt> label + <dd> text per line. Delete the whole <dl> if not needed. -->
+          <dl class="credits">
+            <dt>Exhibited</dt><dd><em>Show title</em> (group show), Venue, City, 2026</dd>
+            <dt>Photographer</dt><dd>Name</dd>
+          </dl>
+        </div>
+      </div>
+
+    <!-- 6. VIDEO (optional). On Vimeo/YouTube choose Share > Embed, copy only the src="..." address into the iframe below.
+         Vimeo:   https://player.vimeo.com/video/123456789
+         YouTube: https://www.youtube-nocookie.com/embed/VIDEO_ID
+         Delete this whole block if the work has no video. -->
+    <div class="embed">
+      <iframe src="https://player.vimeo.com/video/123456789" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Title of the work"></iframe>
+    </div>
+
+    <!-- 7. PHOTOS: one <figure> per photo. <figcaption> is optional. -->
+    <section class="images">
+      <figure>
+        <img src="../images/my-new-work/01.jpg" alt="Short description of what is in the photo" loading="lazy">
+        <figcaption>optional caption</figcaption>
+      </figure>
+
+      <!-- two photos side by side -->
+      <figure>
+        <div class="pair">
+          <img src="../images/my-new-work/02.jpg" alt="Short description" loading="lazy">
+          <img src="../images/my-new-work/03.jpg" alt="Short description" loading="lazy">
+        </div>
+      </figure>
+    </section>
+
+    <!-- 8. BOOK / ZINE PAGES (optional): a label, then selected spreads as pairs or single figures. Delete if not needed. -->
+    <h2 class="label section-label">From the book</h2>
+    <section class="images">
+      <figure>
+        <div class="pair">
+          <img src="../images/my-new-work/04.jpg" alt="Spread from the book" loading="lazy">
+          <img src="../images/my-new-work/05.jpg" alt="Spread from the book" loading="lazy">
+        </div>
+      </figure>
+    </section>
+    </article>
+
+    <!-- 9. PREVIOUS / NEXT: link to the works before and after this one -->
+    <nav class="prev-next">
+      <a href="previous-work.html">← Previous work title</a>
+      <a href="next-work.html">Next work title →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">© 2026 Nisan Günalçın</footer>
+</body>
+</html>
