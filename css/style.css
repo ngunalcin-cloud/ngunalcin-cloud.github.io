@@ -124,17 +124,17 @@ main { padding: 0 var(--pad); }
   margin: 0 0 18px;
 }
 
-.button {
-  display: inline-block;
-  padding: 9px 22px 8px;
-  border: 1px solid var(--ink);
+/* text-only link button, e.g. "Portfolio →" under the recent works */
+.more {
+  margin: 48px 0 0;
+  text-align: right;
   font-family: var(--cond);
-  font-weight: 500;
-  font-size: 18px;
+  font-weight: 600;
+  font-size: 19px;
   letter-spacing: .06em;
   text-transform: uppercase;
 }
-.button:hover { color: var(--red); border-color: var(--red); }
+.more a { text-decoration: none; }
 
 /* ------------------------------------------------------------------
    Home
